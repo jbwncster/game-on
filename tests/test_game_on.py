@@ -45,7 +45,7 @@ class GameOnIntegrationTests(unittest.TestCase):
     def test_catalog_and_privacy(self):
         board=self.client.get("/api/board")
         self.assertEqual(board.status_code,200)
-        self.assertEqual(len(board.json["items"]),28)
+        self.assertEqual(len(board.json["items"]),32)
         self.assertNotIn("condition_note",board.json["items"][0])
 
     def test_maintenance_requires_login(self):
@@ -86,17 +86,18 @@ class GameOnIntegrationTests(unittest.TestCase):
         result=self.client.get("/api/staff/stats",headers=h)
         self.assertEqual(result.status_code,200)
         data=result.json
-        self.assertEqual(len(data["item_statuses"]),28)
+        self.assertEqual(len(data["item_statuses"]),32)
         counts=data["status_counts"]
-        self.assertEqual(sum(counts.values()),28)
-        self.assertEqual(counts["Available"],26)
+        self.assertEqual(sum(counts.values()),32)
+        self.assertEqual(counts["Available"],30)
         self.assertEqual(counts["Checked out"],1)
         self.assertEqual(counts["Overdue"],0)
         self.assertEqual(counts["Out of service"],1)
         self.assertEqual(data["item_statuses"][0]["status"],"Checked out")
         self.assertEqual(data["item_statuses"][1]["status"],"Out of service")
         self.assertEqual(data["item_statuses"][1]["condition_note"],"Staff review needed")
-        self.assertEqual(data["by_item"][1]["status"],"Out of service")
+        by_title={row["title"]:row for row in data["by_item"]}
+        self.assertEqual(by_title["Great Plains Prairie"]["status"],"Out of service")
         self.client.post("/api/staff/stats/reset",headers=h,
             json={"confirmation":"CLEAR STATS","password":self.password})
         after=self.client.get("/api/staff/stats",headers=h).json

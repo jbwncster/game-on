@@ -1,6 +1,6 @@
 # Game On! — Eastern Wake Campus Library
 
-Manual availability tracker for 28 games, puzzles and LEGO items. **All checkouts are 3-hour loans.** This does **not** integrate with SirsiDynix; the official checkout and return must happen in SirsiDynix first.
+Manual availability tracker for 32 games, puzzles and LEGO items. **All checkouts are 3-hour loans.** This does **not** integrate with SirsiDynix; the official checkout and return must happen in SirsiDynix first.
 
 ## Student features
 - Search titles, barcodes, categories, and call numbers
@@ -32,7 +32,7 @@ Open `/libguides-snippet` for HTML that links to the student catalog in a new ta
 Download the SVG at `/qr` for a shelf flyer or LibGuides image. **Verify the QR code opens the deployed public catalog before printing it.**
 
 ## Cover images
-The 28 `items.json` entries refer to `static/covers/cover_01.webp` through `cover_28.webp`. Align covers with the seven-page Adobe Express PDF. *Amazing Coral Reef* has no verified exact box cover in that document; keep its placeholder until identified. The earlier extracted ZIP is not automatically synced to GitHub.
+The 32 `items.json` entries refer to `static/covers/cover_01.webp` through `cover_32.webp`. Items 1–28 align with the seven-page Adobe Express PDF; items 29–32 (added December 2026) use the BoardGameGeek images from the four-card print sheet. *Amazing Coral Reef* has no verified exact box cover in that document; keep its placeholder until identified. The earlier extracted ZIP is not automatically synced to GitHub.
 
 ## Testing
 Run `python -m unittest discover -s tests -v`. Also manually test: staff login, real barcode scanner input, each maintenance state, 3-hour due times, CSV download/reset, connection interruption, mobile layouts, screen readers, and persistence across a fresh deployment. Confirm with Wake Tech IT before publishing or hosting product imagery.
