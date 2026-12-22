@@ -390,5 +390,61 @@
     "loan_label": "RESERVE (Ask front desk)",
     "source": "Eastern_Wake_Games_On_Reserve_Adobe_Express_Editable(1).pdf",
     "source_page": 7
+  },
+  {
+    "id": "item-29",
+    "title": "Crack List",
+    "category": "Card game · 2–8 players",
+    "details": "New · December 2026",
+    "barcode": "33063002096906",
+    "call_number": "BOARD GAME",
+    "warning": null,
+    "image": "/static/covers/cover_29.webp",
+    "description": "Fast-paced categories game. Give an answer starting with the letter on your card.",
+    "loan_label": "RESERVE (Ask front desk)",
+    "source": "Eastern_Wake_Games_Cards_All_BGG_Images_Dec2026.pdf",
+    "source_page": 1
+  },
+  {
+    "id": "item-30",
+    "title": "Choose Your Own Adventure: House of Danger",
+    "category": "Narrative adventure · 1+ players",
+    "details": "New · December 2026",
+    "barcode": "33063002096799",
+    "call_number": "BOARD GAME",
+    "warning": null,
+    "image": "/static/covers/cover_30.webp",
+    "description": "Explore a mysterious house, make choices, and uncover the story together.",
+    "loan_label": "RESERVE (Ask front desk)",
+    "source": "Eastern_Wake_Games_Cards_All_BGG_Images_Dec2026.pdf",
+    "source_page": 1
+  },
+  {
+    "id": "item-31",
+    "title": "Qwirkle with Trays",
+    "category": "Strategy game · 2–4 players",
+    "details": "New · December 2026",
+    "barcode": "33063002096807",
+    "call_number": "BOARD GAME",
+    "warning": null,
+    "image": "/static/covers/cover_31.webp",
+    "description": "Create lines by matching wooden tiles by color or shape to score points.",
+    "loan_label": "RESERVE (Ask front desk)",
+    "source": "Eastern_Wake_Games_Cards_All_BGG_Images_Dec2026.pdf",
+    "source_page": 1
+  },
+  {
+    "id": "item-32",
+    "title": "Ticket to Ride (2025 Refresh)",
+    "category": "Strategy game · 2–5 players",
+    "details": "New · December 2026",
+    "barcode": "33063002096815",
+    "call_number": "BOARD GAME",
+    "warning": null,
+    "image": "/static/covers/cover_32.webp",
+    "description": "Collect train cards, connect cities, and complete railway routes.",
+    "loan_label": "RESERVE (Ask front desk)",
+    "source": "Eastern_Wake_Games_Cards_All_BGG_Images_Dec2026.pdf",
+    "source_page": 1
   }
 ]
